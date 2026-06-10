@@ -1,0 +1,19 @@
+{
+  "name": "cypress-e2e-suite",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:auth": "cypress run --spec cypress/e2e/auth.cy.js",
+    "cy:run:api": "cypress run --spec cypress/e2e/api.cy.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.17.0"
+  }
+}
